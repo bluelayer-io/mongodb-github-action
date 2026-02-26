@@ -1,5 +1,7 @@
 # See https://github.com/krzema12/github-actions-typing
 inputs:
+  mongodb-image:
+    type: string
   mongodb-version:
     type: string
   mongodb-replica-set:
@@ -11,4 +13,16 @@ inputs:
   mongodb-username:
     type: string
   mongodb-password:
+    type: string
+  mongodb-container-name:
+    type: string
+  mongodb-key:
+    type: string
+  mongodb-authsource:
+    type: string
+  mongodb-replica-set-host:
+    type: string
+  docker-network:
+    type: string
+  docker-network-alias:
     type: string
